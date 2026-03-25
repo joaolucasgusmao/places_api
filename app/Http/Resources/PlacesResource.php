@@ -17,6 +17,7 @@ class PlacesResource extends JsonResource
         return [
             'id' => $this->id,
             'name' => $this->name,
+            'teste' => $this->name,
             'slug' => $this->slug,
             'city' => $this->city,
             'state' => $this->state,
